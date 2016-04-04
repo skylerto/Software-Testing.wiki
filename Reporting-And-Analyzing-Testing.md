@@ -48,33 +48,33 @@ To write a fully effective bug/feature report you must:
 
 A typical form includes many of the following fields
 
-From QA
-1. Problem Report Number
-2. Reported By
-3. Date Reported
-4. Program (or component) name
-5. Release Number
-6. Version (build) identifier
-7. Configurations
-8. Report Type
-9. Can Reproduce
-10. Severity
-11. Priority
-12. Problem Summary
-13. Key words
-14. Problem description and how to reproduce it.
-15. Suggested fix
-16. Status
+From QA  
+1. Problem Report Number  
+2. Reported By  
+3. Date Reported  
+4. Program (or component) name  
+5. Release Number  
+6. Version (build) identifier  
+7. Configurations  
+8. Report Type  
+9. Can Reproduce  
+10. Severity  
+11. Priority  
+12. Problem Summary  
+13. Key words  
+14. Problem description and how to reproduce it  
+15. Suggested fix  
+16. Status  
 
-From QA Manager
-17. Resolution
+From QA Manager  
+17. Resolution  
   - Pending, Fixed, Cannot reproduce, Deferred, As designed, need info,
-    duplicate, withdrawn.
-18. Resolution version
-19. Resolved by
-20. Resolution tested by
-21. Change history
-22. Comments
+    duplicate, withdrawn.  
+18. Resolution version  
+19. Resolved by  
+20. Resolution tested by  
+21. Change history  
+22. Comments  
 
 ## Testing Oracles
 
