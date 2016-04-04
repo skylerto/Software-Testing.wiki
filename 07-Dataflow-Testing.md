@@ -28,15 +28,19 @@ appears in a predicate expression     - Always in nodes with outdegree ≥ 2
   - A node in the program is a kill node for a variable v, written as KILL(v, n), if the variable is deallocated at the statement fragment in that node
 
 ## Example 2 - Billing program
+
+``` java
 public int calculateBill (int usage) { double bill = 0;
 if (usage > 0) { bill = 40; } if (usage > 100) {
 if (usage <= 200) { bill = bill + (usage     - 100) *0.5; } else { bill = bill + 50 + (usage     - 200) * 0.1; }
 if (bill >= 100) { bill = bill * 0.9; } }
 return bill; }
 Kill node for bill
+```
 
-![](./assets/ex-max.png)
-![](./assets/ex-max-1.png)
+![Example cont 1](./assets/ex-max.png)
+
+![Example cont 2](./assets/ex-max02.png)
 
 ## Definition-Use path
   - What is a du-path (definition-use path)?
