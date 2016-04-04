@@ -1,0 +1,1 @@
+Input domain testing is the most commonly taught (and perhaps the most commonly used) software testing technique. We will see a number of approaches to input domain testing. We will then study some of its limitations
