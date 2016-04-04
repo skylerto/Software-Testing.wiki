@@ -35,6 +35,8 @@ slicing)
     - Reusing part of a program which implements a well- tested approach to some problem. Often in such situations (especially for legacy code), the code we want to reuse will be intermingled with all sort of other unrelated code.
     - Static slicing is ideal as a technique for extracting the part of the program we require, while leaving behind the part of the program that we are not interested in
 
+![Dynamic slicing example](./assets/dyn-sl.png)
+
 ## Applications of program slicing
   - Program comprehension
   - Debugging
