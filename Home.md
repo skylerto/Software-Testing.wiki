@@ -88,11 +88,12 @@ The DT is **limited by** a complete set of rules that are consistent. **Benefit*
 
 ## White Box testing Techniques
 
-What is white box testing?
+White-box testing is based on specific knowledge of the source code to define the test cases and to examine outputs.  
 
 ### Path Testing
 
 For all the details on [Path Testing](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage).
+
 
 How it works, their application, underlying assumptions and limitations.
 
