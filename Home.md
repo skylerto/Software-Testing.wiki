@@ -6,9 +6,75 @@ within the development process. The course emphasizes the view that design
 should be carried out with verification in mind to achieve overall project
 goals.
 
-## Learning Objective
+## Learning Objectives 
   - Learn testing techniques and the situations in which they apply
   - Apply real-world testing tools and frameworks
   - Learn how to file bug reports
   - Understand and apply different manual and automated software testing techniques
   - Understand the importance of systematic testing
+
+## Topics
+  - General Software Engineering Concepts
+  - Black Box testing Techniques
+  - White Box testing Techniques
+  - Mutation testing Techniques
+  - Load testing Techniques
+  - Empirical Software Engineering
+  - Software Defect Prediction
+
+## General Software Engineering Concepts
+
+### Software Development Process
+
+The Waterfall Method is **BAD** do not use it. Agile is good, use it.
+
+### All Software Verification Techniques
+TL;DR test cases, execution path analysis, code review, formal proof.
+  - Testing: Exercising software to try and generate failures.
+    - Pro: no false positives, Con: incomplete
+  - Static Verification: Identify all possible execution paths and potential problems associated with that path.
+    - Pro: Complete, Con: false positives, expensive
+  - Inspection/Review/Walkthrough: Systematic group review of program text, i.e. code reviews.
+    - Pro: systematic, thorough, Cons: informal, subjective
+  - Formal Proof: proving that the program text implements the program specification.
+    - Pro: strong guarantees, Con: complex, expensive.
+
+### Limitations of Software Testing
+
+  - Dijkstra: “Program Testing can be used to show the presence of defects, but never their absence”.
+  - It is impossible to fully test a software system in a reasonable amount of time or money
+  - “When is testing complete? When you run out of time or money.”
+
+### Levels of Software Testing
+
+  - Unit testing: assess software with respect to implementation
+  - Module Testing: assess software with respect to detail design
+  - Integration Testing: assess software with respect to subsystem design (how it comes together)
+  - System Testing: assess software with respect to architecture design (Reliability, maintainability, usability)
+  - Acceptance Testing: assess software with respect to requirements (check against customer requirements)
+  - Regression Testing: ensure that new changes do not break the functionality of existing code
+
+## Black Box testing Techniques
+
+### Boundary Value Testing
+
+For all the details on [Boundary Value Testing](https://github.com/skylerto/Software-Testing/wiki/02-Boundary-Value-Testing)
+how it works, their applications, their underlying assumptions and limitations.
+
+### Equivalence Class Testing
+
+how it works, their applications, their underlying assumptions and limitations.
+
+### Decision Table Testing
+
+how it works, their applications, their underlying assumptions and limitations.
+
+## White Box testing Techniques
+
+## Mutation testing Techniques
+
+## Load testing Techniques
+
+## Empirical Software Engineering
+
+## Software Defect Prediction
