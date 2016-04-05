@@ -22,7 +22,9 @@ above.
 
 ## Advantages
 
-Independent variables, single fault assumption. Physical quantities.
+  - Independent variables
+  - Single fault assumption
+  - Physical quantities.
 
 ## Limitations
 
