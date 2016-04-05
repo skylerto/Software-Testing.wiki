@@ -82,7 +82,7 @@ For all the details on [Decision Table Testing](https://github.com/skylerto/Soft
 
 DT breaks up the unit into conditions and actions. The table describes what *actions* are to be taken with the *conditions* arise, we call these *rules*. Conditions represent input, Actions represent output. From this table we derive our test cases based on the rules.
 
-![Printer DT](./assets/dt-printer.png)
+![Printer Troubleshooting DT](./assets/dt-printer.png)
 
 The DT is **limited by** a complete set of rules that are consistent. **Benefit** is that it provides a plain english representation of the test cases.
 
