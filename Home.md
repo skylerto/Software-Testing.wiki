@@ -175,10 +175,17 @@ Load Testing attempts to mimic multiple users repeatedly performing the same tas
 
 For all the details on [Empirical Software Engineering](https://github.com/skylerto/Software-Testing/wiki/12-Empirical-Studies-in-Software-Testing).
 
+Empirical software engineering is a field of research that emphasize the use of empirical studies of all kinds to accumulate knowledge.
+
 How it works, their application, underlying assumptions and limitations.
 
 ### Software Defect Prediction
 
-For all the details on [Software Defect Prediction](https://github.com/skylerto/Software-Testing/wiki/13-Software-Defect-Prediction).
+For all the details on [Software Defect Prediction](https://github.com/skylerto/Software-Testing/wiki/13-Software-Defect-Prediction).  
 
-How it works, their application, underlying assumptions and limitations.
+Software Defect Prediction (SDP) is the line of research that concerned with building prediction models, which leverage software metrics to predict defect-prone areas of a software. The motivation is predict where QA should spend more time testing/looking for bugs. Learning from past mistakes and help protect from future bugs. Metrics such as the amount of times a particular piece of code has been changed can effect if the system sees that portion of code as bug prone.
+
+#### Bug Prediction Models
+  - Statistical: Naive Bayes, Multivariate Adaptive Regression splines model (MARS), Logistic regression, Linear regression.
+  - Tree-based: Decision treets, Random forests, Classification and regression trees model (CART), recursive partitioning, Support Vector Machine (SVM)
+
