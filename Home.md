@@ -62,7 +62,7 @@ Black box testing techniques involve looking only at the specification for testi
 
 For all the details on [Boundary Value Testing](https://github.com/skylerto/Software-Testing/wiki/02-Boundary-Value-Testing).  
 
-The BVT technique involves selecting (5) specific values from the input domain (min, min+, nom, max-, max). We then test the unit over the selected domain with the single fault assumption in mind; Failures are only rarely the result of the simultaneous occurrences of two (or more) faults. I.e. hold one value constant while cycling the rest. We often extend BVT in 5 ways: Robustness (include max+ and min-), Worst Case (ignore the single fault assumption), Robust Worst Case (combination of both), Special Value (use logical guess), and Random (randomly select values). Works well for independent variables, and physical quantities. Limitations include dependent variables, logical variables (e.g. a PIN), and boolean variables.
+The BVT technique involves selecting (5) specific values from the input domain (min, min+, nom, max-, max). We then test the unit over the selected domain with the single fault assumption in mind; Failures are only rarely the result of the simultaneous occurrences of two (or more) faults. I.e. hold one value constant while cycling the rest. We often extend BVT in 5 ways: Robustness (include max+ and min-), Worst Case (ignore the single fault assumption), Robust Worst Case (combination of both), Special Value (use logical guess), and Random (randomly select values). **Works well** for independent variables, and physical quantities. **Limitations** include dependent variables, logical variables (e.g. a PIN), and boolean variables.
 
 ### Equivalence Class Testing
 
