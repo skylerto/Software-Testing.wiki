@@ -112,9 +112,15 @@ How it works, their application, underlying assumptions and limitations.
 
 For all the details on [Coverage Metrics](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage#test-coverage).  
 
-This metric is often used in in industry, often we use [coveralls](https://coveralls.io/) on github. Our goal is to cover all possible branches of the code. By analyzing the execution paths we can determine the coverage metrics.
+This metric is often used in in industry, often we use [coveralls](https://coveralls.io/) on github. Our goal is to cover all possible branches of the code. By analyzing the execution paths we can determine the coverage metrics. Typical coverage target is 80-90%.
+
+#### Benefits
+
+Works well for providing a metric to analyze testing productivity.
 
 #### Limitations
+
+Coverage metrics are not always accurate.
 
 ##### Example
   - May produce drastically different numbers
