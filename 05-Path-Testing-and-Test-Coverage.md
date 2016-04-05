@@ -69,7 +69,8 @@
     - Segment coverage will be 50% in both cases
 
   - Statement coverage is most used in industry
-  - Typical coverage target is 80-90%     - Why don’t we aim at 100%?
+  - Typical coverage target is 80-90%
+    - Why don’t we aim at 100%?
 
 ## Statement coverage problems
   - Predicate may be tested for only one value (misses many bugs)
