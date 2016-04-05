@@ -173,4 +173,12 @@ How it works, their application, underlying assumptions and limitations.
 
 ### Empirical Software Engineering
 
+For all the details on []().
+
+How it works, their application, underlying assumptions and limitations.
+
 ### Software Defect Prediction
+
+For all the details on []().
+
+How it works, their application, underlying assumptions and limitations.
