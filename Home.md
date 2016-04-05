@@ -167,7 +167,7 @@ High cost of generating the mutants and executing each test case against them.
 
 For all the details on [Load testing Techniques](https://github.com/skylerto/Software-Testing/wiki/11-Load-Testing)
 
-How it works, their application, underlying assumptions and limitations.
+Load Testing attempts to mimic multiple users repeatedly performing the same tasks, take hours or even days. These tests show how the system reacts, if it can handle the requests. We use probabilistic models to determine how we place the load on our system.
 
 ## Advanced Software Testing Topics
 
