@@ -94,8 +94,13 @@ White-box testing is based on specific knowledge of the source code to define th
 
 For all the details on [Path Testing](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage).
 
+Path testing includes breaking the program text into a program graph whose nodes are statement fragments and edges represent control flow. From this graph we determine paths of execution, which turn into test cases. We define these with a grammar: 
+  - Label: a node/statement fragment
+  - Loops: (nodes in the loop)*
 
-How it works, their application, underlying assumptions and limitations.
+Example: ABC(DEF)*DGL, the path DEF can be executed any number of times.
+
+**Limitations** include concurrency issues. **Works well** for generating code coverage metrics.
 
 ### Data Flow Testing
 
@@ -105,7 +110,16 @@ How it works, their application, underlying assumptions and limitations.
 
 ### Coverage Metrics
 
-For all the details on [Coverage Metrics](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage).
+For all the details on [Coverage Metrics](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage#test-coverage).  
+
+This metric is often used in in industry, often we use [coveralls](https://coveralls.io/) on github. Our goal is to cover all possible branches of the code. By analyzing the execution paths we can determine the coverage metrics.
+
+#### Limitations
+  - May produce drastically different numbers
+    - Assume two segments P and Q
+    - P has one statement, Q has nine
+    - Exercising only one of the segments will give 10% or 90% statement coverage
+    - Segment coverage will be 50% in both cases
 
 How it works, their application, underlying assumptions and limitations.
 
