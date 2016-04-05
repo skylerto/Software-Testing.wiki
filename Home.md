@@ -88,6 +88,20 @@ The DT is **limited by** a complete set of rules that are consistent. **Benefit*
 
 ## White Box testing Techniques
 
+What is white box testing?
+
+### Path Testing
+
+How it works, their application, underlying assumptions and limitations.
+
+### Data Flow Testing
+
+How it works, their application, underlying assumptions and limitations.
+
+### Coverage Metrics
+
+How it works, their application, underlying assumptions and limitations.
+
 ## Mutation testing Techniques
 
 ## Load testing Techniques
