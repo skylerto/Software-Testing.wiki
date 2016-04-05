@@ -106,7 +106,25 @@ Example: ABC(DEF)*DGL, the path DEF can be executed any number of times.
 
 For all the details on [Data Flow Testing](https://github.com/skylerto/Software-Testing/wiki/07-Dataflow-Testing).
 
-How it works, their application, underlying assumptions and limitations.
+Data Flow testing attempts to cut down on redundancy presented in testing all possible paths. To do so, we must segment out program text into 4 classifications: 
+  - **Definition**: A node is declared for the first time
+  - **P-Use**: Predicate use (if, while)
+  - **C-Use**: Computation use (assigning another value to it)
+  - **Kill Node**: a return, halts execution
+
+From this segmented code we create a program graph, labelling the nodes with the program segments as well as their classification. From the program graph we then break it up into execution paths with the following criteria:
+  - **All-Defs**: all the paths which define, or redefine a variable (from it's definition to a use).
+  - **All-Uses**: all reasonable paths that include the definition and all uses.
+  - **All-P-Uses/Some-C-Uses**:  all paths which lead from a defining node to a P-use, if there is no P-use, then the path ends at the first C-Use
+  - **All-C-Uses/Some-P-Uses**: all paths which lead from a defining node to a C-use, if there is no C-use, then the path ends at the first P-Use
+
+#### Benefits
+
+Cuts down on the number of execution paths which need to be considered.
+
+#### Limitations
+
+Provides a lot of pre-test overhead (expensive).
 
 ### Coverage Metrics
 
@@ -135,6 +153,8 @@ How it works, their application, underlying assumptions and limitations.
 
 ## Load testing Techniques
 
-## Empirical Software Engineering
+## Advanced Software Testing Topics
 
-## Software Defect Prediction
+### Empirical Software Engineering
+
+### Software Defect Prediction
