@@ -15,7 +15,7 @@ values include:
 
 ## Single Fault Assumptions
 
-Failures are only rarely the result of the simultaneous occurances of two (or
+Failures are only rarely the result of the simultaneous occurrences of two (or
 more) faults. We generate test cases as such for all i where i represents values
 of all but one variable x_i at nominal. x_i assumes all 5 values presented
 above.
