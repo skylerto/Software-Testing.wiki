@@ -153,7 +153,15 @@ Coverage metrics are not always accurate.
 
 For all the details on [Mutation testing Techniques](https://github.com/skylerto/Software-Testing/wiki/09-Mutation-Testing)
 
-How it works, their application, underlying assumptions and limitations.
+The goal of mutation testing to to determine the adequacy of the test suite. Mutation testing attempts to manipulate your source code, run it through your test suite, to ensure that if the source code is changed that your tests behave accordingly. This is usually accomplished by a tool. If the tool returns with un-killed mutants than the test case is inadequate and should be redefined taking these into account.
+
+#### Benefits
+
+Effective way to measure the adequacy of test cases.
+
+#### Limitations
+
+High cost of generating the mutants and executing each test case against them.
 
 ## Load testing Techniques
 
