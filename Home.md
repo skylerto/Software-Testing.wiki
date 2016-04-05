@@ -41,9 +41,9 @@ TL;DR test cases, execution path analysis, code review, formal proof.
 
 ### Limitations of Software Testing
 
-  - Dijkstra: “Program Testing can be used to show the presence of defects, but never their absence”.
+  - Dijkstra: "Program Testing can be used to show the presence of defects, but never their absence".
   - It is impossible to fully test a software system in a reasonable amount of time or money
-  - “When is testing complete? When you run out of time or money.”
+  - "When is testing complete? When you run out of time or money."
 
 ### Levels of Software Testing
 
@@ -56,12 +56,17 @@ TL;DR test cases, execution path analysis, code review, formal proof.
 
 ## Black Box testing Techniques
 
+Black box testing techniques involve looking only at the specification for testing inspiration. It involves careful consideration of only the input and output from the system/unit/method. 
+
 ### Boundary Value Testing
 
-For all the details on [Boundary Value Testing](https://github.com/skylerto/Software-Testing/wiki/02-Boundary-Value-Testing)
-how it works, their applications, their underlying assumptions and limitations.
+For all the details on [Boundary Value Testing](https://github.com/skylerto/Software-Testing/wiki/02-Boundary-Value-Testing).  
+
+The BVT technique involves selecting (5) specific values from the input domain (min, min+, nom, max-, max). We then test the unit over the selected domain with the single fault assumption in mind; Failures are only rarely the result of the simultaneous occurrences of two (or more) faults. I.e. hold one value constant while cycling the rest. We often extend BVT in 5 ways: Robustness (include max+ and min-), Worst Case (ignore the single fault assumption), Robust Worst Case (combination of both), Special Value (use logical guess), and Random (randomly select values). Works well for independent variables, and physical quantities. Limitations include dependent variables, logical variables (e.g. a PIN), and boolean variables.
 
 ### Equivalence Class Testing
+
+For all the details on [Equivalence Class Testing](https://github.com/skylerto/Software-Testing/wiki/03-Equivalence-Class-Testing).  
 
 how it works, their applications, their underlying assumptions and limitations.
 
