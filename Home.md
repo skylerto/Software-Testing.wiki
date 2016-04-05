@@ -173,12 +173,12 @@ How it works, their application, underlying assumptions and limitations.
 
 ### Empirical Software Engineering
 
-For all the details on []().
+For all the details on [Empirical Software Engineering](https://github.com/skylerto/Software-Testing/wiki/12-Empirical-Studies-in-Software-Testing).
 
 How it works, their application, underlying assumptions and limitations.
 
 ### Software Defect Prediction
 
-For all the details on []().
+For all the details on [Software Defect Prediction](https://github.com/skylerto/Software-Testing/wiki/13-Software-Defect-Prediction).
 
 How it works, their application, underlying assumptions and limitations.
