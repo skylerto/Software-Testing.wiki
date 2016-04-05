@@ -30,13 +30,13 @@ The Waterfall Method is **BAD** do not use it. Agile is good, use it.
 
 ### All Software Verification Techniques
 TL;DR test cases, execution path analysis, code review, formal proof.
-  - Testing: Exercising software to try and generate failures.
+  - **Testing**: Exercising software to try and generate failures.
     - Pro: no false positives, Con: incomplete
-  - Static Verification: Identify all possible execution paths and potential problems associated with that path.
+  - **Static Verification**: Identify all possible execution paths and potential problems associated with that path.
     - Pro: Complete, Con: false positives, expensive
-  - Inspection/Review/Walkthrough: Systematic group review of program text, i.e. code reviews.
+  - **Inspection/Review/Walkthrough**: Systematic group review of program text, i.e. code reviews, pair programming.
     - Pro: systematic, thorough, Cons: informal, subjective
-  - Formal Proof: proving that the program text implements the program specification.
+  - **Formal Proof**: proving that the program text implements the program specification.
     - Pro: strong guarantees, Con: complex, expensive.
 
 ### Limitations of Software Testing
@@ -47,12 +47,12 @@ TL;DR test cases, execution path analysis, code review, formal proof.
 
 ### Levels of Software Testing
 
-  - Unit testing: assess software with respect to implementation
-  - Module Testing: assess software with respect to detail design
-  - Integration Testing: assess software with respect to subsystem design (how it comes together)
-  - System Testing: assess software with respect to architecture design (Reliability, maintainability, usability)
-  - Acceptance Testing: assess software with respect to requirements (check against customer requirements)
-  - Regression Testing: ensure that new changes do not break the functionality of existing code
+  - **Unit Testing**: assess software with respect to implementation
+  - **Module Testing**: assess software with respect to detail design
+  - **Integration Testing**: assess software with respect to subsystem design (how it comes together)
+  - **System Testing**: assess software with respect to architecture design (Reliability, maintainability, usability)
+  - **Acceptance Testing**: assess software with respect to requirements (check against customer requirements)
+  - **Regression Testing**: ensure that new changes do not break the functionality of existing code
 
 ## Black Box testing Techniques
 
