@@ -68,9 +68,17 @@ The BVT technique involves selecting (5) specific values from the input domain (
 
 For all the details on [Equivalence Class Testing](https://github.com/skylerto/Software-Testing/wiki/03-Equivalence-Class-Testing).  
 
-how it works, their applications, their underlying assumptions and limitations.
+In ECT we partition the set of all test cases into mutually disjoint subsets whose union is the entire set. We then choose *one* test case from each subset. There are 4 ways to select test cases from these sets: 
+  - Weak Normal: include only one test per subset in the input domain
+  - Strong Normal: include a test case for every subset
+  - Weak Robust: include a only one test case per subset both inside and outside the input domain
+  - Strong Robust: include a test case for every subset both inside and outside the input domain
+
+ECT **works well** for independent variables, and physical quantities. **Limitations** include dependent variables, logical variables (e.g. a PIN), and boolean variables.
 
 ### Decision Table Testing
+
+For all the details on [Decision Table Testing](https://github.com/skylerto/Software-Testing/wiki/04-Decision-Table-based-Testing).  
 
 how it works, their applications, their underlying assumptions and limitations.
 
