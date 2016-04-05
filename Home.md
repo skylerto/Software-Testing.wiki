@@ -115,6 +115,8 @@ For all the details on [Coverage Metrics](https://github.com/skylerto/Software-T
 This metric is often used in in industry, often we use [coveralls](https://coveralls.io/) on github. Our goal is to cover all possible branches of the code. By analyzing the execution paths we can determine the coverage metrics.
 
 #### Limitations
+
+##### Example
   - May produce drastically different numbers
     - Assume two segments P and Q
     - P has one statement, Q has nine
