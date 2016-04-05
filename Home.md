@@ -92,13 +92,19 @@ What is white box testing?
 
 ### Path Testing
 
+For all the details on [Path Testing](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage).
+
 How it works, their application, underlying assumptions and limitations.
 
 ### Data Flow Testing
 
+For all the details on [Data Flow Testing](https://github.com/skylerto/Software-Testing/wiki/07-Dataflow-Testing).
+
 How it works, their application, underlying assumptions and limitations.
 
 ### Coverage Metrics
+
+For all the details on [Coverage Metrics](https://github.com/skylerto/Software-Testing/wiki/05-Path-Testing-and-Test-Coverage).
 
 How it works, their application, underlying assumptions and limitations.
 
