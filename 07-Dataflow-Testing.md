@@ -30,11 +30,23 @@ appears in a predicate expression     - Always in nodes with outdegree ≥ 2
 ## Example 2 - Billing program
 
 ``` java
-public int calculateBill (int usage) { double bill = 0;
-if (usage > 0) { bill = 40; } if (usage > 100) {
-if (usage <= 200) { bill = bill + (usage     - 100) *0.5; } else { bill = bill + 50 + (usage     - 200) * 0.1; }
-if (bill >= 100) { bill = bill * 0.9; } }
-return bill; }
+public int calculateBill (int usage) { 
+  double bill = 0;
+  if (usage > 0) { 
+    bill = 40; 
+  } 
+  if (usage > 100) {
+    if (usage <= 200) { 
+      bill = bill + (usage     - 100) *0.5; 
+    } else { 
+      bill = bill + 50 + (usage     - 200) * 0.1; 
+    }
+    if (bill >= 100) { 
+      bill = bill * 0.9; 
+    } 
+  }
+  return bill; 
+}
 Kill node for bill
 ```
 
