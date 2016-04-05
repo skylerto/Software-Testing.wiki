@@ -147,11 +147,19 @@ Coverage metrics are not always accurate.
     - Exercising only one of the segments will give 10% or 90% statement coverage
     - Segment coverage will be 50% in both cases
 
-How it works, their application, underlying assumptions and limitations.
+
 
 ## Mutation testing Techniques
 
+For all the details on [Mutation testing Techniques](https://github.com/skylerto/Software-Testing/wiki/09-Mutation-Testing)
+
+How it works, their application, underlying assumptions and limitations.
+
 ## Load testing Techniques
+
+For all the details on [Load testing Techniques](https://github.com/skylerto/Software-Testing/wiki/11-Load-Testing)
+
+How it works, their application, underlying assumptions and limitations.
 
 ## Advanced Software Testing Topics
 
